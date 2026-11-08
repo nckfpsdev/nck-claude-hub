@@ -1,0 +1,99 @@
+/**
+ * Novidades verificadas. Só entra aqui o que tem fonte oficial e data publicada.
+ * Conferido nas notas de versão da Anthropic em 08/11/2026.
+ * Ordem: mais recente primeiro (o build também ordena por data).
+ */
+const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-notes';
+
+export const UPDATES = [
+  {
+    id: 'personal-finance',
+    title: 'Personal Finance chega ao Claude, em beta',
+    date: '2026-11-05',
+    category: 'Recursos',
+    summary:
+      'Beta que permite ligar contas bancárias, cartões e investimentos ao Claude para ver saldos e gastos num lugar só. Disponível nos planos Pro, Max e Ultra, apenas nos Estados Unidos.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
+    id: 'agent-skills-aaif',
+    title: 'Anthropic doa o padrão Agent Skills para a Agentic AI Foundation',
+    date: '2026-10-22',
+    category: 'Skills',
+    summary:
+      'O formato aberto de Agent Skills passa a ser mantido pela Agentic AI Foundation, com a proposta de seguir neutro em relação a fornecedores e guiado pela comunidade.',
+    source: 'Anthropic',
+    url: 'https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation',
+  },
+  {
+    id: 'claude-duet',
+    title: 'Claude Duet abre prévia de pesquisa',
+    date: '2026-10-21',
+    category: 'Agentes',
+    summary:
+      'Aplicativo em que o Claude trabalha como agente proativo. Entrou no ar como research preview por lista de espera; a central de ajuda indica disponibilidade nos planos Pro, Max e Ultra, apenas nos Estados Unidos.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
+    id: 'haiku-5-5',
+    title: 'Lançamento do Claude Haiku 5.5',
+    date: '2026-10-07',
+    category: 'Modelos',
+    summary:
+      'Segundo a Anthropic, é o modelo pequeno mais rápido e mais barato da linha, pensado para tarefas de grande volume como resumo, subagentes e uso de navegador.',
+    source: 'Anthropic',
+    url: 'https://www.anthropic.com/claude-haiku-5-5',
+  },
+  {
+    id: 'api-credits',
+    title: 'Créditos mensais de API nos planos Max e Team',
+    date: '2026-10-07',
+    category: 'Planos',
+    summary:
+      'Os planos Max e Team passam a incluir créditos mensais de API para rodar aplicações e agentes próprios. É preciso vincular uma organização do Console nas configurações de cobrança.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
+    id: 'sonnet-5-5',
+    title: 'Lançamento do Claude Sonnet 5.5',
+    date: '2026-09-28',
+    category: 'Modelos',
+    summary:
+      'Segundo a Anthropic, o Sonnet 5.5 é mais rápido e tem custo menor que o Opus 5.5, como alternativa para a maior parte das tarefas.',
+    source: 'Anthropic',
+    url: 'https://www.anthropic.com/claude-sonnet-5-5',
+  },
+  {
+    id: 'build-plugins',
+    title: 'Portal para publicar plugins no diretório do Claude',
+    date: '2026-09-25',
+    category: 'Plugins',
+    summary:
+      'Quem cria plugins passa a submetê-los ao diretório do Claude por um portal próprio, acompanhar a revisão e ver dados de uso depois que o plugin entra no ar.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
+    id: 'opus-5-5',
+    title: 'Lançamento do Claude Opus 5.5',
+    date: '2026-09-22',
+    category: 'Modelos',
+    summary:
+      'A Anthropic apresenta o Opus 5.5 com foco em programação agêntica e trabalho de conhecimento, com custo de execução menor que o Opus 5 em cargas típicas.',
+    source: 'Anthropic',
+    url: 'https://www.anthropic.com/claude-opus-5-5',
+  },
+  {
+    id: 'design-todos-planos',
+    title: 'Claude Design, Slides e Docs em qualquer conversa e em todos os planos',
+    date: '2026-09-16',
+    category: 'Recursos',
+    summary:
+      'Passa a ser possível pedir um design, um deck ou um documento em qualquer conversa, inclusive no Claude Code. Os artifacts ficam disponíveis em todos os planos, incluindo o gratuito; nos planos Enterprise seguem em beta.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+];
