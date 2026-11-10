@@ -14,7 +14,9 @@ const code = (env, codeStr, title) => ({ type: 'code', env, code: codeStr, title
 const note = (text, title) => ({ type: 'callout', tone: 'info', title, text });
 const warn = (text, title) => ({ type: 'callout', tone: 'warn', title, text });
 
-export const GUIDES = [
+import { EXTRA_GUIDES } from './guides-extra.mjs';
+
+const BASE_GUIDES = [
   {
     slug: 'graphify-obsidian',
     title: 'Graphify + Obsidian: como ajudar o Claude a consumir menos tokens',
@@ -943,3 +945,5 @@ export const GUIDES = [
     ],
   },
 ];
+
+export const GUIDES = [...BASE_GUIDES, ...EXTRA_GUIDES];

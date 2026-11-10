@@ -1,11 +1,41 @@
 /**
  * Novidades verificadas. Só entra aqui o que tem fonte oficial e data publicada.
- * Conferido nas notas de versão da Anthropic em 08/11/2026.
+ * Conferido nas notas de versão e no site da Anthropic em 10/11/2026.
  * Ordem: mais recente primeiro (o build também ordena por data).
  */
 const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-notes';
 
 export const UPDATES = [
+  {
+    id: 'fable-mythos-5-2',
+    title: 'Claude Fable 5.2 e Claude Mythos 5.2',
+    date: '2026-11-09',
+    category: 'Modelos',
+    summary:
+      'Fable e Mythos são o mesmo modelo de base; o Fable traz salvaguardas fortes de cibersegurança e biologia para ficar disponível a todos, e o Mythos vai para organizações aprovadas nos programas de verificação. A Anthropic informa geração até 30% mais rápida que a 5.1 e preço menor: US$ 8 por milhão de tokens de entrada e US$ 40 de saída, com modo rápido opcional. Para a maior parte do trabalho de código e conhecimento, a própria empresa recomenda começar pelo Opus 5.5.',
+    source: 'Anthropic',
+    url: 'https://www.anthropic.com/claude-fable-and-mythos-5-2',
+  },
+  {
+    id: 'cost-code-tags',
+    title: 'Gasto por código de custo com tags de projeto (beta)',
+    date: '2026-11-06',
+    category: 'Administração',
+    summary:
+      'Organizações Enterprise elegíveis podem marcar projetos com os códigos que já usam, como código de cobrança ou número de caso, e acompanhar a maior parte do gasto por tag.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
+    id: 'enterprise-security-controls',
+    title: 'Novos controles de segurança e administração para o Claude Enterprise',
+    date: '2026-11-05',
+    category: 'Administração',
+    summary:
+      'Centro de segurança, hooks de inferência, gestão centralizada e controles de acesso adicionais, vários em beta, voltados a equipes de segurança.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
   {
     id: 'personal-finance',
     title: 'Personal Finance chega ao Claude, em beta',

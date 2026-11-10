@@ -10,7 +10,7 @@ export const SITE = {
   // Perfis públicos do Nck. Deixe null para não exibir.
   github: 'https://github.com/nckfpsdev',
   // Data da última conferência de links e comandos.
-  verifiedAt: '2026-11-08',
+  verifiedAt: '2026-11-10',
 };
 
 export const NAV = [
