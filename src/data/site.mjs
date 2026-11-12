@@ -9,6 +9,7 @@ export const SITE = {
   locale: 'pt_BR',
   // Perfis públicos do Nck. Deixe null para não exibir.
   github: 'https://github.com/nckfpsdev',
+  instagram: 'https://www.instagram.com/nckdevoficial',
   // Data da última conferência de links e comandos.
   verifiedAt: '2026-11-10',
 };

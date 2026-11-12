@@ -47,6 +47,7 @@ export const ICON = {
   info: I('<circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/>'),
   alert: I('<path d="M12 3 2 21h20L12 3Z"/><path d="M12 10v4"/><path d="M12 17h.01"/>'),
   github: I('<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.5 2-5-2-7-2"/>'),
+  instagram: I('<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>'),
   chevron: I('<path d="m6 9 6 6 6-6"/>'),
 };
 
@@ -271,6 +272,7 @@ ${ogImage ? `<meta property="og:image" content="${ogImage}" />` : ''}
     <nav aria-label="Principal" class="nav__menu" id="menu" data-menu>
       <ul class="nav__list">${nav}</ul>
     </nav>
+    ${SITE.instagram ? `<a class="social-btn" href="${SITE.instagram}" target="_blank" rel="noopener noreferrer" aria-label="Instagram do Nck (abre em nova aba)" title="Instagram">${ICON.instagram.replace('width="18" height="18"', 'width="20" height="20"')}</a>` : ''}
     <button type="button" class="search-btn" data-open-search aria-haspopup="dialog" aria-controls="palette">
       ${ICON.search}<span class="search-btn__label">Buscar</span><kbd class="kbd" aria-hidden="true">Ctrl K</kbd>
     </button>
@@ -299,6 +301,7 @@ function footer(rel) {
       </a>
       <p class="footer__tag">Descobrir. Entender. Instalar. Usar.</p>
       ${SITE.github ? `<a class="footer__gh" href="${SITE.github}" target="_blank" rel="noopener noreferrer">${ICON.github}<span>GitHub do Nck</span></a>` : ''}
+      ${SITE.instagram ? `<a class="footer__gh" href="${SITE.instagram}" target="_blank" rel="noopener noreferrer">${ICON.instagram}<span>Instagram do Nck</span></a>` : ''}
     </div>
     <nav aria-label="Rodapé"><p class="footer__h">Navegar</p><ul class="footer__list">${links}<li><a href="${rel}biblioteca.html">Biblioteca completa</a></li></ul></nav>
     <div class="footer__notes">
