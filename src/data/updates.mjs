@@ -7,6 +7,16 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-meetings-beta',
+    title: 'Claude Meetings chega em beta para Team e Enterprise',
+    date: '2026-11-12',
+    category: 'Recursos',
+    summary:
+      'Beta que permite adicionar o Claude a uma chamada do Google Meet como participante visível, que faz anotações, responde perguntas e cria artefatos, como documentos, quadros e slides, durante a reunião. Disponível nos planos Team e Enterprise, no Claude e no Claude Desktop.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
     id: 'fable-mythos-5-2',
     title: 'Claude Fable 5.2 e Claude Mythos 5.2',
     date: '2026-11-09',
