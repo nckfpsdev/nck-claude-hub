@@ -15,6 +15,9 @@ const note = (text, title) => ({ type: 'callout', tone: 'info', title, text });
 const warn = (text, title) => ({ type: 'callout', tone: 'warn', title, text });
 
 import { EXTRA_GUIDES } from './guides-extra.mjs';
+import { GUIDES_NOV15_DEV } from './guides-nov15-dev.mjs';
+import { GUIDES_NOV15_VIDEO } from './guides-nov15-video.mjs';
+import { GUIDES_NOV15_PROMPTS } from './guides-nov15-prompts.mjs';
 
 const BASE_GUIDES = [
   {
@@ -946,4 +949,4 @@ const BASE_GUIDES = [
   },
 ];
 
-export const GUIDES = [...BASE_GUIDES, ...EXTRA_GUIDES];
+export const GUIDES = [...BASE_GUIDES, ...EXTRA_GUIDES, ...GUIDES_NOV15_DEV, ...GUIDES_NOV15_VIDEO, ...GUIDES_NOV15_PROMPTS];

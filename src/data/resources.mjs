@@ -19,6 +19,8 @@
  * Comandos reproduzidos do README do projeto ou do guia de origem — sempre com link.
  */
 
+import { RESOURCES_NOV15 } from './resources-nov15.mjs';
+
 const CHECK = 'Repositório conferido em 04/11/2026. Projetos mudam: confira o README antes de instalar.';
 
 const section = (id, heading, ...blocks) => ({ id, heading, blocks });
@@ -956,4 +958,5 @@ export const RESOURCES = [
       ),
     ],
   },
+  ...RESOURCES_NOV15,
 ];

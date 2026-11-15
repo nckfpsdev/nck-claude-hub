@@ -1,6 +1,6 @@
 /**
  * Novidades verificadas. Só entra aqui o que tem fonte oficial e data publicada.
- * Conferido nas notas de versão e no site da Anthropic em 10/11/2026.
+ * Conferido nas notas de versão e no site da Anthropic em 10/11/2026; o item de 24/07/2026 foi conferido na página do blog em 15/11/2026.
  * Ordem: mais recente primeiro (o build também ordena por data).
  */
 const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-notes';
@@ -145,5 +145,15 @@ export const UPDATES = [
       'Passa a ser possível pedir um design, um deck ou um documento em qualquer conversa, inclusive no Claude Code. Os artifacts ficam disponíveis em todos os planos, incluindo o gratuito; nos planos Enterprise seguem em beta.',
     source: 'Notas de versão do Claude',
     url: RELEASE_NOTES,
+  },
+  {
+    id: 'context-engineering-claude-5',
+    title: 'Anthropic publica as “novas regras de engenharia de contexto” para a geração Claude 5',
+    date: '2026-07-24',
+    category: 'Claude Code',
+    summary:
+      'Em post de Thariq Shihipar no blog oficial, a Anthropic diz ter removido mais de 80% do prompt de sistema do Claude Code para modelos como o Claude Opus 5 e o Claude Fable 5, sem perda mensurável nas avaliações de programação. O texto contrasta práticas antigas e novas: regras → julgamento, exemplos → interfaces, tudo de cara → divulgação progressiva, repetição → descrições simples, memória em CLAUDE.md → memória automática e especificações simples → referências ricas. Publicado em julho; entra aqui por ser a base do guia sobre CLAUDE.md.',
+    source: 'Blog da Anthropic',
+    url: 'https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models',
   },
 ];
