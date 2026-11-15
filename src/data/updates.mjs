@@ -7,6 +7,16 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'managed-agents-self-hosted',
+    title: 'Claude Managed Agents passa a poder rodar na sua própria infraestrutura',
+    date: '2026-11-12',
+    category: 'Agentes',
+    summary:
+      'A Plataforma Claude lançou o Managed Agents autohospedado: a organização roda todo o serviço e guarda agentes, sessões e histórico de sessões na própria infraestrutura. O servidor envia as requisições de modelo ao provedor escolhido, que é a Anthropic por padrão. O acesso é solicitado à equipe de conta da Anthropic.',
+    source: 'Notas de versão da Plataforma Claude',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview',
+  },
+  {
     id: 'claude-meetings-beta',
     title: 'Claude Meetings chega em beta para Team e Enterprise',
     date: '2026-11-12',
