@@ -7,6 +7,16 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-code-changelog-2026-11-13',
+    title: 'Claude Code no VS Code ganha sugestões de próximo prompt e login pelo Console',
+    date: '2026-11-13',
+    category: 'Claude Code',
+    summary:
+      'No VS Code, o Claude Code passa a mostrar sugestões do próximo prompt no terminal, que a tecla Tab aceita; a opção promptSuggestionEnabled: false no settings.json as desliga. Também chegam login pelo Console que não cria chave de API e um campo para colar a URL de redirecionamento ao autenticar em servidores MCP via SSH, WSL e contêineres.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
     id: 'managed-agents-self-hosted',
     title: 'Claude Managed Agents passa a poder rodar na sua própria infraestrutura',
     date: '2026-11-12',
