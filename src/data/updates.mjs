@@ -7,6 +7,46 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-desktop-release-channel-2026-11-17',
+    title: 'Claude Desktop ganha canais de versão: Stable e Latest',
+    date: '2026-11-17',
+    category: 'Recursos',
+    summary:
+      'Ao escolher um canal de versão, você define qual versão do Claude Desktop recebe nas atualizações. O canal Stable é o padrão e recebe versões com menos frequência, após mais testes; o Latest recebe uma versão cerca de uma vez por dia.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
+    id: 'platform-linked-billing-2026-11-17',
+    title: 'Faturamento vinculado chega em beta na API da Claude',
+    date: '2026-11-17',
+    category: 'Administração',
+    summary:
+      'Clientes de um app podem vincular a própria organização Claude e pagar pelo uso do app. O desenvolvedor define billing_policy em cada requisição de /v1/messages ou /v1/chat/completions para escolher quem paga; o recurso funciona para organizações que pagam a Anthropic diretamente pelo uso da API.',
+    source: 'Notas de versão da Plataforma Claude',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview',
+  },
+  {
+    id: 'claude-code-changelog-2026-11-16',
+    title: 'Claude Code: Code Mode passa a funcionar com equipes de agentes',
+    date: '2026-11-16',
+    category: 'Claude Code',
+    summary:
+      'Com equipes de agentes ativadas, o Claude Code passa a permitir o Code Mode. Quem já tinha o Code Mode ligado passa a iniciar as sessões com equipes nesse modo.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
+    id: 'platform-text-watermark-2026-11-16',
+    title: 'Texto gerado pelos modelos Claude passa a ter marca d’água',
+    date: '2026-11-16',
+    category: 'Modelos',
+    summary:
+      'Textos gerados pelo Claude Opus 4.6, Opus 4.5, Sonnet 4.5 e Haiku 4.5 recebem a marca d’água de texto da Anthropic nas plataformas suportadas. Se a requisição definir temperature, top_p ou top_k com valor não padrão, o texto pode não receber a marca.',
+    source: 'Notas de versão da Plataforma Claude',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview',
+  },
+  {
     id: 'claude-code-changelog-2026-11-13',
     title: 'Claude Code no VS Code ganha sugestões de próximo prompt e login pelo Console',
     date: '2026-11-13',
