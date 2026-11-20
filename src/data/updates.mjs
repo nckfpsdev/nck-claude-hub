@@ -7,6 +7,26 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-code-changelog-2026-11-19-tasks',
+    title: 'Claude Code 2.1.329: /tasks passa a listar agendamentos e forks da sessão',
+    date: '2026-11-19',
+    category: 'Claude Code',
+    summary:
+      'A versão 2.1.329 adiciona ao /tasks as tarefas agendadas da sessão, os wakeups do /loop, o objetivo e os forks da conversa. O /code-review sem alvo passa a revisar a branch inteira contra a branch padrão. Tarefas agendadas salvas por versões anteriores precisam ser agendadas de novo em sessões novas com login.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
+    id: 'claude-code-changelog-2026-11-19-auto-mode',
+    title: 'Claude Code 2.1.328: modo automático para Opus 4.6 e Sonnet 4.6 em plataformas de terceiros',
+    date: '2026-11-19',
+    category: 'Claude Code',
+    summary:
+      'O modo automático passa a funcionar com Claude Opus 4.6 e Sonnet 4.6 no Amazon Bedrock, no Google Cloud, no Microsoft Foundry e no gateway de apps do Claude. Sessões interativas sem modo de permissão definido começam nele.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
     id: 'claude-desktop-release-channel-2026-11-17',
     title: 'Claude Desktop ganha canais de versão: Stable e Latest',
     date: '2026-11-17',
