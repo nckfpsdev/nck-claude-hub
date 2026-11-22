@@ -7,27 +7,27 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
-    id: 'claude-code-changelog-2026-11-19-tasks',
-    title: 'Claude Code 2.1.329: /tasks passa a listar agendamentos e forks da sessão',
-    date: '2026-11-19',
+    id: 'claude-code-changelog-2026-11-20-2-1-330',
+    title: 'Claude Code 2.1.330: login em organizações do Enterprise Admin Console e gráficos automáticos',
+    date: '2026-11-20',
     category: 'Claude Code',
     summary:
-      'A versão 2.1.329 adiciona ao /tasks as tarefas agendadas da sessão, os wakeups do /loop, o objetivo e os forks da conversa. O /code-review sem alvo passa a revisar a branch inteira contra a branch padrão. Tarefas agendadas salvas por versões anteriores precisam ser agendadas de novo em sessões novas com login.',
+      'Após claude auth login, o Claude Code aplica as configurações da organização gerenciada no Enterprise Admin Console e usa o provedor de nuvem ou gateway dela. A versão também inclui o easel, um mod embutido que desenha gráficos quando pedido, disponível no Pro, no Max e, onde houver, no Team e no Enterprise, no macOS e no Linux; ele pode ser desligado em /config.',
     source: 'Changelog do Claude Code',
     url: 'https://code.claude.com/docs/en/changelog',
   },
   {
-    id: 'claude-code-changelog-2026-11-19-auto-mode',
-    title: 'Claude Code 2.1.328: modo automático para Opus 4.6 e Sonnet 4.6 em plataformas de terceiros',
-    date: '2026-11-19',
-    category: 'Claude Code',
+    id: 'computer-use-team-enterprise-beta-2026-11-20',
+    title: 'Computer use chega em beta para os planos Team e Enterprise',
+    date: '2026-11-20',
+    category: 'Recursos',
     summary:
-      'O modo automático passa a funcionar com Claude Opus 4.6 e Sonnet 4.6 no Amazon Bedrock, no Google Cloud, no Microsoft Foundry e no gateway de apps do Claude. Sessões interativas sem modo de permissão definido começam nele.',
-    source: 'Changelog do Claude Code',
-    url: 'https://code.claude.com/docs/en/changelog',
+      'O Claude pode ver a tela do usuário e trabalhar nos aplicativos de desktop que forem liberados. Funciona no novo Claude no Claude Desktop e no Claude na web e no celular, quando o Acesso ao computador está ativado; a liberação para as organizações é gradual.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
   },
   {
-    id: 'claude-desktop-release-channel-2026-11-17',
+    id: 'claude-driver-release-channel-2026-11-17',
     title: 'Claude Desktop ganha canais de versão: Stable e Latest',
     date: '2026-11-17',
     category: 'Recursos',
@@ -36,194 +36,3 @@ export const UPDATES = [
     source: 'Notas de versão do Claude',
     url: RELEASE_NOTES,
   },
-  {
-    id: 'platform-linked-billing-2026-11-17',
-    title: 'Faturamento vinculado chega em beta na API da Claude',
-    date: '2026-11-17',
-    category: 'Administração',
-    summary:
-      'Clientes de um app podem vincular a própria organização Claude e pagar pelo uso do app. O desenvolvedor define billing_policy em cada requisição de /v1/messages ou /v1/chat/completions para escolher quem paga; o recurso funciona para organizações que pagam a Anthropic diretamente pelo uso da API.',
-    source: 'Notas de versão da Plataforma Claude',
-    url: 'https://platform.claude.com/docs/en/release-notes/overview',
-  },
-  {
-    id: 'claude-code-changelog-2026-11-16',
-    title: 'Claude Code: Code Mode passa a funcionar com equipes de agentes',
-    date: '2026-11-16',
-    category: 'Claude Code',
-    summary:
-      'Com equipes de agentes ativadas, o Claude Code passa a permitir o Code Mode. Quem já tinha o Code Mode ligado passa a iniciar as sessões com equipes nesse modo.',
-    source: 'Changelog do Claude Code',
-    url: 'https://code.claude.com/docs/en/changelog',
-  },
-  {
-    id: 'platform-text-watermark-2026-11-16',
-    title: 'Texto gerado pelos modelos Claude passa a ter marca d’água',
-    date: '2026-11-16',
-    category: 'Modelos',
-    summary:
-      'Textos gerados pelo Claude Opus 4.6, Opus 4.5, Sonnet 4.5 e Haiku 4.5 recebem a marca d’água de texto da Anthropic nas plataformas suportadas. Se a requisição definir temperature, top_p ou top_k com valor não padrão, o texto pode não receber a marca.',
-    source: 'Notas de versão da Plataforma Claude',
-    url: 'https://platform.claude.com/docs/en/release-notes/overview',
-  },
-  {
-    id: 'claude-code-changelog-2026-11-13',
-    title: 'Claude Code no VS Code ganha sugestões de próximo prompt e login pelo Console',
-    date: '2026-11-13',
-    category: 'Claude Code',
-    summary:
-      'No VS Code, o Claude Code passa a mostrar sugestões do próximo prompt no terminal, que a tecla Tab aceita; a opção promptSuggestionEnabled: false no settings.json as desliga. Também chegam login pelo Console que não cria chave de API e um campo para colar a URL de redirecionamento ao autenticar em servidores MCP via SSH, WSL e contêineres.',
-    source: 'Changelog do Claude Code',
-    url: 'https://code.claude.com/docs/en/changelog',
-  },
-  {
-    id: 'managed-agents-self-hosted',
-    title: 'Claude Managed Agents passa a poder rodar na sua própria infraestrutura',
-    date: '2026-11-12',
-    category: 'Agentes',
-    summary:
-      'A Plataforma Claude lançou o Managed Agents autohospedado: a organização roda todo o serviço e guarda agentes, sessões e histórico de sessões na própria infraestrutura. O servidor envia as requisições de modelo ao provedor escolhido, que é a Anthropic por padrão. O acesso é solicitado à equipe de conta da Anthropic.',
-    source: 'Notas de versão da Plataforma Claude',
-    url: 'https://platform.claude.com/docs/en/release-notes/overview',
-  },
-  {
-    id: 'claude-meetings-beta',
-    title: 'Claude Meetings chega em beta para Team e Enterprise',
-    date: '2026-11-12',
-    category: 'Recursos',
-    summary:
-      'Beta que permite adicionar o Claude a uma chamada do Google Meet como participante visível, que faz anotações, responde perguntas e cria artefatos, como documentos, quadros e slides, durante a reunião. Disponível nos planos Team e Enterprise, no Claude e no Claude Desktop.',
-    source: 'Notas de versão do Claude',
-    url: RELEASE_NOTES,
-  },
-  {
-    id: 'fable-mythos-5-2',
-    title: 'Claude Fable 5.2 e Claude Mythos 5.2',
-    date: '2026-11-09',
-    category: 'Modelos',
-    summary:
-      'Fable e Mythos são o mesmo modelo de base; o Fable traz salvaguardas fortes de cibersegurança e biologia para ficar disponível a todos, e o Mythos vai para organizações aprovadas nos programas de verificação. A Anthropic informa geração até 30% mais rápida que a 5.1 e preço menor: US$ 8 por milhão de tokens de entrada e US$ 40 de saída, com modo rápido opcional. Para a maior parte do trabalho de código e conhecimento, a própria empresa recomenda começar pelo Opus 5.5.',
-    source: 'Anthropic',
-    url: 'https://www.anthropic.com/claude-fable-and-mythos-5-2',
-  },
-  {
-    id: 'cost-code-tags',
-    title: 'Gasto por código de custo com tags de projeto (beta)',
-    date: '2026-11-06',
-    category: 'Administração',
-    summary:
-      'Organizações Enterprise elegíveis podem marcar projetos com os códigos que já usam, como código de cobrança ou número de caso, e acompanhar a maior parte do gasto por tag.',
-    source: 'Notas de versão do Claude',
-    url: RELEASE_NOTES,
-  },
-  {
-    id: 'enterprise-security-controls',
-    title: 'Novos controles de segurança e administração para o Claude Enterprise',
-    date: '2026-11-05',
-    category: 'Administração',
-    summary:
-      'Centro de segurança, hooks de inferência, gestão centralizada e controles de acesso adicionais, vários em beta, voltados a equipes de segurança.',
-    source: 'Notas de versão do Claude',
-    url: RELEASE_NOTES,
-  },
-  {
-    id: 'personal-finance',
-    title: 'Personal Finance chega ao Claude, em beta',
-    date: '2026-11-05',
-    category: 'Recursos',
-    summary:
-      'Beta que permite ligar contas bancárias, cartões e investimentos ao Claude para ver saldos e gastos num lugar só. Disponível nos planos Pro, Max e Ultra, apenas nos Estados Unidos.',
-    source: 'Notas de versão do Claude',
-    url: RELEASE_NOTES,
-  },
-  {
-    id: 'agent-skills-aaif',
-    title: 'Anthropic doa o padrão Agent Skills para a Agentic AI Foundation',
-    date: '2026-10-22',
-    category: 'Skills',
-    summary:
-      'O formato aberto de Agent Skills passa a ser mantido pela Agentic AI Foundation, com a proposta de seguir neutro em relação a fornecedores e guiado pela comunidade.',
-    source: 'Anthropic',
-    url: 'https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation',
-  },
-  {
-    id: 'claude-duet',
-    title: 'Claude Duet abre prévia de pesquisa',
-    date: '2026-10-21',
-    category: 'Agentes',
-    summary:
-      'Aplicativo em que o Claude trabalha como agente proativo. Entrou no ar como research preview por lista de espera; a central de ajuda indica disponibilidade nos planos Pro, Max e Ultra, apenas nos Estados Unidos.',
-    source: 'Notas de versão do Claude',
-    url: RELEASE_NOTES,
-  },
-  {
-    id: 'haiku-5-5',
-    title: 'Lançamento do Claude Haiku 5.5',
-    date: '2026-10-07',
-    category: 'Modelos',
-    summary:
-      'Segundo a Anthropic, é o modelo pequeno mais rápido e mais barato da linha, pensado para tarefas de grande volume como resumo, subagentes e uso de navegador.',
-    source: 'Anthropic',
-    url: 'https://www.anthropic.com/claude-haiku-5-5',
-  },
-  {
-    id: 'api-credits',
-    title: 'Créditos mensais de API nos planos Max e Team',
-    date: '2026-10-07',
-    category: 'Planos',
-    summary:
-      'Os planos Max e Team passam a incluir créditos mensais de API para rodar aplicações e agentes próprios. É preciso vincular uma organização do Console nas configurações de cobrança.',
-    source: 'Notas de versão do Claude',
-    url: RELEASE_NOTES,
-  },
-  {
-    id: 'sonnet-5-5',
-    title: 'Lançamento do Claude Sonnet 5.5',
-    date: '2026-09-28',
-    category: 'Modelos',
-    summary:
-      'Segundo a Anthropic, o Sonnet 5.5 é mais rápido e tem custo menor que o Opus 5.5, como alternativa para a maior parte das tarefas.',
-    source: 'Anthropic',
-    url: 'https://www.anthropic.com/claude-sonnet-5-5',
-  },
-  {
-    id: 'build-plugins',
-    title: 'Portal para publicar plugins no diretório do Claude',
-    date: '2026-09-25',
-    category: 'Plugins',
-    summary:
-      'Quem cria plugins passa a submetê-los ao diretório do Claude por um portal próprio, acompanhar a revisão e ver dados de uso depois que o plugin entra no ar.',
-    source: 'Notas de versão do Claude',
-    url: RELEASE_NOTES,
-  },
-  {
-    id: 'opus-5-5',
-    title: 'Lançamento do Claude Opus 5.5',
-    date: '2026-09-22',
-    category: 'Modelos',
-    summary:
-      'A Anthropic apresenta o Opus 5.5 com foco em programação agêntica e trabalho de conhecimento, com custo de execução menor que o Opus 5 em cargas típicas.',
-    source: 'Anthropic',
-    url: 'https://www.anthropic.com/claude-opus-5-5',
-  },
-  {
-    id: 'design-todos-planos',
-    title: 'Claude Design, Slides e Docs em qualquer conversa e em todos os planos',
-    date: '2026-09-16',
-    category: 'Recursos',
-    summary:
-      'Passa a ser possível pedir um design, um deck ou um documento em qualquer conversa, inclusive no Claude Code. Os artifacts ficam disponíveis em todos os planos, incluindo o gratuito; nos planos Enterprise seguem em beta.',
-    source: 'Notas de versão do Claude',
-    url: RELEASE_NOTES,
-  },
-  {
-    id: 'context-engineering-claude-5',
-    title: 'Anthropic publica as “novas regras de engenharia de contexto” para a geração Claude 5',
-    date: '2026-07-24',
-    category: 'Claude Code',
-    summary:
-      'Em post de Thariq Shihipar no blog oficial, a Anthropic diz ter removido mais de 80% do prompt de sistema do Claude Code para modelos como o Claude Opus 5 e o Claude Fable 5, sem perda mensurável nas avaliações de programação. O texto contrasta práticas antigas e novas: regras → julgamento, exemplos → interfaces, tudo de cara → divulgação progressiva, repetição → descrições simples, memória em CLAUDE.md → memória automática e especificações simples → referências ricas. Publicado em julho; entra aqui por ser a base do guia sobre CLAUDE.md.',
-    source: 'Blog da Anthropic',
-    url: 'https://claude.com/blog/the-new-rules-of-context-engineering-for-claude-5-generation-models',
-  },
-];
