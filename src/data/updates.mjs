@@ -7,6 +7,46 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-code-changelog-2026-11-23-2-1-331',
+    title: 'Claude Code 2.1.331: Code Mode em Bedrock, Google Cloud, Microsoft Foundry e Claude Platform on AWS',
+    date: '2026-11-23',
+    category: 'Claude Code',
+    summary:
+      'A versão leva o Code Mode às sessões de terminal nessas quatro plataformas. O claude doctor passa a mostrar se a API pode ser alcançada, com o status HTTP ou o erro. Também chega a variável CLAUDE_CODE_DISABLE_RESPONSE_COMPRESSION, para proxies que cortam respostas comprimidas.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
+    id: 'platform-opus-4-5-deprecation-2026-11-23',
+    title: 'Claude Opus 4.5 entra em descontinuação na API',
+    date: '2026-11-23',
+    category: 'Modelos',
+    summary:
+      'A Anthropic anunciou a descontinuação do Claude Opus 4.5 (claude-opus-4-5), com aposentadoria na API marcada para 22 de janeiro de 2027. A recomendação é migrar para o Claude Opus 5.5.',
+    source: 'Notas de versão da Plataforma Claude',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview',
+  },
+  {
+    id: 'platform-enterprise-frontier-safeguards-2026-11-23',
+    title: 'Enterprise Frontier Safeguards entra em beta na Plataforma Claude',
+    date: '2026-11-23',
+    category: 'Administração',
+    summary:
+      'Recurso de retenção zero de dados (ZDR) para organizações elegíveis que usam os modelos mais capazes: a Anthropic não retém prompts nem respostas, e cópias criptografadas vão para um bucket na nuvem da própria organização. Disponível na Plataforma Claude, na Plataforma Claude on AWS e nos Claude Models no Google Cloud.',
+    source: 'Notas de versão da Plataforma Claude',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview',
+  },
+  {
+    id: 'claude-mobile-new-look-2026-11-20',
+    title: 'Claude Mobile ganha visual renovado, começando pelo iOS',
+    date: '2026-11-20',
+    category: 'Recursos',
+    summary:
+      'O novo visual chega aos poucos, começando pelo Claude para iOS. Conversas, projetos e plano continuam os mesmos e não há nada para ligar; a nova versão exige iOS 26 ou posterior.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
     id: 'claude-code-changelog-2026-11-20-2-1-330',
     title: 'Claude Code 2.1.330: login em organizações do Enterprise Admin Console e gráficos automáticos',
     date: '2026-11-20',
