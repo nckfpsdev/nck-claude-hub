@@ -7,6 +7,46 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-code-changelog-2026-11-25-2-1-332',
+    title: 'Claude Code 2.1.332: skills vindas de servidores MCP em beta',
+    date: '2026-11-25',
+    category: 'Claude Code',
+    summary:
+      'A versão traz skills de servidores MCP, em beta, que aparecem no menu / no formato servidor:skill. Também chega o evento de hook PreSkillShellCommand, que pode recusar comandos de shell de uma skill ao carregá-la. No Microsoft Foundry, o modelo padrão passa a ser o Sonnet 5.5.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
+    id: 'claude-monthly-recap-ga-2026-11-24',
+    title: 'Resumo mensal sai do beta e passa a incluir sessões do Claude Code e tarefas do Cowork',
+    date: '2026-11-24',
+    category: 'Recursos',
+    summary:
+      'O resumo mensal (Reflect, em Configurações) deixa o beta nos planos Free, Pro, Max e Ultra, na web, no Claude Desktop e nos apps iOS e Android. Ele agora pode usar as sessões do Claude Code e as tarefas do Cowork na nuvem, e você pode apagar os resumos guardados.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
+    id: 'claude-artifacts-as-apps-beta-2026-11-24',
+    title: 'Artifacts podem ser instalados como apps no Mac e no Windows (beta)',
+    date: '2026-11-24',
+    category: 'Recursos',
+    summary:
+      'Um artifact criado pelo Claude pode virar um app no computador, com janela e ícone próprios, e abrir como qualquer outro programa. O recurso está em beta e pode interagir com o sistema operacional, como outros apps.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
+    id: 'claude-connector-file-transfer-beta-2026-11-24',
+    title: 'Claude envia arquivos a apps conectados e salva arquivos vindos deles (beta)',
+    date: '2026-11-24',
+    category: 'Recursos',
+    summary:
+      'A transferência de arquivos com conectores chega em beta, aos poucos, nos planos Pro, Max e Ultra. Nos planos Team e Enterprise, ela fica disponível quando um proprietário da organização a ativa.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
     id: 'claude-code-changelog-2026-11-23-2-1-331',
     title: 'Claude Code 2.1.331: Code Mode em Bedrock, Google Cloud, Microsoft Foundry e Claude Platform on AWS',
     date: '2026-11-23',
