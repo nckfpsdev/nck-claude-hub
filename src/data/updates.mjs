@@ -7,6 +7,26 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-mythos-govcloud-2026-11-30',
+    title: 'Claude Mythos 5.2 chega ao AWS GovCloud para defesa cibernética verificada',
+    date: '2026-11-30',
+    category: 'Modelos',
+    summary:
+      'Organizações verificadas do setor público dos EUA podem usar Claude Mythos 5.2, Opus 5.5 e Sonnet 5.5 para defesa cibernética pelo Amazon Bedrock no AWS GovCloud (US). O acesso ao Mythos depende de aprovação pelo Cyber Verification Program. É a primeira vez que o Mythos está nessa região, também para cargas de trabalho sujeitas a ITAR.',
+    source: 'Claude (claude.com)',
+    url: 'https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud',
+  },
+  {
+    id: 'claude-ship-beta-2026-11-23',
+    title: 'Claude Ship em beta: revisão, correção e aprovação de pull requests',
+    date: '2026-11-23',
+    category: 'Claude Code',
+    summary:
+      'Claude Ship reúne o Code Review (já disponível), o PR Steward e o Claude Approvals (estes dois em beta) para revisar, corrigir e aprovar pull requests conforme as políticas de cada equipe. Está disponível nos planos Team e Enterprise para repositórios do GitHub, e o comando /ship chega ao Claude Code e ao app de desktop.',
+    source: 'Claude (claude.com)',
+    url: 'https://claude.com/resources/articles/introducing-claude-ship',
+  },
+  {
     id: 'claude-code-changelog-2026-11-25-2-1-332',
     title: 'Claude Code 2.1.332: skills vindas de servidores MCP em beta',
     date: '2026-11-25',
