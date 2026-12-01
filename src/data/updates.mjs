@@ -7,6 +7,26 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-code-changelog-2026-11-30-2-1-333',
+    title: 'Claude Code 2.1.333: REVIEW.md no /code-review e parada de um agente de workflow',
+    date: '2026-11-30',
+    category: 'Claude Code',
+    summary:
+      'Com a versão 2.1.333, o /code-review local passa a seguir o arquivo REVIEW.md da raiz do branch padrão do repositório. Claude também pode parar um agente de um workflow enquanto os outros continuam. Chega ainda a variável CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1, que impede o parser do PowerShell de rodar junto com a nova tentativa.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
+    id: 'claude-projects-beta-2026-11-30',
+    title: 'Nova versão de projetos entra em beta para Team e Enterprise',
+    date: '2026-11-30',
+    category: 'Recursos',
+    summary:
+      'Com a nova versão de projetos, é possível entregar a Claude uma sequência de trabalhos relacionados em uma mesma conversa. O dono da organização ativa o recurso nas configurações; nas organizações Team elegíveis, a ativação padrão começa em 9 de dezembro, salvo se o dono escolher “Keep disabled”.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
     id: 'claude-mythos-govcloud-2026-11-30',
     title: 'Claude Mythos 5.2 chega ao AWS GovCloud para defesa cibernética verificada',
     date: '2026-11-30',
