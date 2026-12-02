@@ -7,6 +7,46 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-code-changelog-2026-12-01-2-1-334',
+    title: 'Claude Code 2.1.334: busca no /model e REVIEW.md em pastas',
+    date: '2026-12-01',
+    category: 'Claude Code',
+    summary:
+      'A versão 2.1.334 adiciona uma caixa de busca ao /model quando a lista tem mais de 25 modelos. O /code-review local passa a seguir arquivos REVIEW.md de pastas acima de uma alteração commitada. Para times e Enterprise, a web ganha a configuração Git providers, desligada por padrão, que limita quais organizações do GitHub podem ser vinculadas.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
+    id: 'platform-managed-agents-bedrock-2026-12-01',
+    title: 'Claude Managed Agents chega em beta no Amazon Bedrock',
+    date: '2026-12-01',
+    category: 'Agentes',
+    summary:
+      'O Claude Managed Agents passa a funcionar em beta pelo Amazon Bedrock. A AWS opera o serviço e cobra o uso, e o acesso é controlado pelo AWS IAM.',
+    source: 'Notas de versão da Plataforma Claude',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview',
+  },
+  {
+    id: 'claude-apple-watch-2026-12-01',
+    title: 'Claude para Apple Watch: conversas por voz',
+    date: '2026-12-01',
+    category: 'Recursos',
+    summary:
+      'É possível ter conversas por voz com o Claude pelo Apple Watch, em todos os planos. A opção vem desligada por padrão nos planos Enterprise e não está disponível no Claude for Intune nem para algumas organizações.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
+    id: 'claude-monthly-recap-time-2026-12-01',
+    title: 'Resumo mensal passa a estimar o tempo com o Claude',
+    date: '2026-12-01',
+    category: 'Recursos',
+    summary:
+      'O resumo mensal (Reflect, em Configurações) mostra agora uma estimativa do seu tempo com o Claude, para os dias a partir de 22 de novembro de 2026.',
+    source: 'Notas de versão do Claude',
+    url: RELEASE_NOTES,
+  },
+  {
     id: 'claude-code-changelog-2026-11-30-2-1-333',
     title: 'Claude Code 2.1.333: REVIEW.md no /code-review e parada de um agente de workflow',
     date: '2026-11-30',
