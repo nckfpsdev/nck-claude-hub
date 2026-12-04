@@ -7,6 +7,86 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-code-changelog-2026-12-03-2-1-336',
+    title: 'Claude Code 2.1.336: hooks e barra de status em organizações do Enterprise Admin Console',
+    date: '2026-12-03',
+    category: 'Claude Code',
+    summary:
+      'A versão 2.1.336 aplica hooks e barra de status vindos de uma organização gerenciada no Enterprise Admin Console, inclusive os já salvos no console. Também adiciona busca nas listas de comandos do /help e a linha que diz quando a compactação automática desiste.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
+    id: 'claude-code-changelog-2026-12-03-2-1-335',
+    title: 'Claude Code 2.1.335: claude mcp add --web e autocompletar de /model',
+    date: '2026-12-03',
+    category: 'Claude Code',
+    summary:
+      'Com a versão 2.1.335, o comando claude mcp add --web adiciona um servidor MCP remoto como conector do claude.ai, em planos pagos. Também chegam o autocompletar com Tab para /model, /effort, /mcp e outros comandos, e o clique em caminhos de arquivo para abri-los ao lado do chat em tela cheia.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
+    id: 'platform-terraform-provider-beta-2026-12-03',
+    title: 'Provedor Terraform da Plataforma Claude em beta',
+    date: '2026-12-03',
+    category: 'Administração',
+    summary:
+      'O provedor Terraform permite gerenciar recursos da Plataforma Claude como código, como workspaces, contas de serviço, emissores de Workload Identity Federation e regras de federação. Também gerencia agentes, ambientes, cofres, skills e memórias do Claude Managed Agents, em alguns provedores de nuvem.',
+    source: 'Notas de versão da Plataforma Claude',
+    url: 'https://platform.claude.com/docs/en/release-notes/overview',
+  },
+  {
+    id: 'claude-mobile-access-control-2026-12-02',
+    title: 'Owners podem restringir ou bloquear o acesso pelos apps móveis do Claude',
+    date: '2026-12-02',
+    category: 'Administração',
+    summary:
+      'Owners de organizações dos planos Team e Enterprise podem restringir ou bloquear o acesso da organização pelos apps móveis do Claude.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/control-claude-mobile-access',
+  },
+  {
+    id: 'claude-sensitivity-label-blocking-ga-2026-12-02',
+    title: 'Bloqueio por rótulo de sensibilidade chega ao acesso geral',
+    date: '2026-12-02',
+    category: 'Administração',
+    summary:
+      'O bloqueio por rótulo de sensibilidade (Microsoft Purview) está disponível para todos. O Claude não lê o conteúdo com os rótulos bloqueados pela organização no conector do Microsoft 365 e no Claude para Word, Excel, PowerPoint e Outlook, com base no melhor esforço.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/sensitivity-label-blocking-generally-available',
+  },
+  {
+    id: 'claude-science-moves-into-claude-2026-12-02',
+    title: 'Acesso ao Claude Science passa a ser feito pelo Claude (beta)',
+    date: '2026-12-02',
+    category: 'Recursos',
+    summary:
+      'O acesso ao Claude Science, em beta, começa a chegar dentro do Claude, na web e no app de desktop. O acesso pelo app independente do Claude Science será encerrado.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/claude-science-moving-into-claude',
+  },
+  {
+    id: 'claude-design-moves-into-claude-2026-12-01',
+    title: 'Claude Design passa a funcionar dentro do Claude',
+    date: '2026-12-01',
+    category: 'Recursos',
+    summary:
+      'O Claude Design agora fica dentro do Claude. O site independente em claude.ai/design será encerrado em 14 de dezembro, então os projetos devem ser movidos ou baixados antes dessa data.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/claude-design-has-moved-into-claude',
+  },
+  {
+    id: 'claude-auto-connect-ga-2026-12-01',
+    title: 'Conexão automática de conectores chega ao acesso geral',
+    date: '2026-12-01',
+    category: 'Administração',
+    summary:
+      'Depois que um administrador ativa a conexão automática, os membros com conta correspondente se conectam aos apps compatíveis no primeiro uso, sem tela de login.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/claude-auto-connect-is-generally-available',
+  },
+  {
     id: 'claude-code-changelog-2026-12-01-2-1-334',
     title: 'Claude Code 2.1.334: busca no /model e REVIEW.md em pastas',
     date: '2026-12-01',
