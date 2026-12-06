@@ -7,6 +7,26 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-inference-hooks-file-checks-2026-12-04',
+    title: 'Inference hooks passam a checar arquivos enviados ao claude.ai (beta)',
+    date: '2026-12-04',
+    category: 'Administração',
+    summary:
+      'O endpoint de inference hooks da organização pode negar uploads cobertos em conversas e projetos clássicos do claude.ai antes de o Claude armazená-los, com base em detalhes do arquivo, rótulo de sensibilidade da Microsoft ou conteúdo. Está em beta no plano Enterprise e desligado por padrão; um Owner ativa em Configurações da organização > Dados e privacidade > Inference hooks.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/inference-hooks-check-uploaded-files',
+  },
+  {
+    id: 'claude-code-changelog-2026-12-04-2-1-337',
+    title: 'Claude Code 2.1.337: /plugin install por endereço git e skills em segundo plano',
+    date: '2026-12-04',
+    category: 'Claude Code',
+    summary:
+      'A versão 2.1.337 permite instalar um plugin com /plugin install usando um endereço git@, https:// ou owner/repo, já pronto para uso. Também chega a opção “Run in background” para skills em execução no Desktop, na nuvem e no Remote Control, além de várias correções em sessões, no computer use e na extensão do VS Code.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
     id: 'claude-code-changelog-2026-12-03-2-1-336',
     title: 'Claude Code 2.1.336: hooks e barra de status em organizações do Enterprise Admin Console',
     date: '2026-12-03',
