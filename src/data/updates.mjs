@@ -7,6 +7,26 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-code-changelog-2026-12-07-2-1-339',
+    title: 'Claude Code 2.1.339: Haiku 5.5 no /model em Bedrock, Vertex e Foundry',
+    date: '2026-12-07',
+    category: 'Claude Code',
+    summary:
+      'A versão 2.1.339 adiciona o Haiku 5.5 ao /model nos provedores Bedrock, Vertex e Foundry. Também chegam Remote Control, /background e /fork ao Code Mode, e um aviso para sessões que se conectam direto à Anthropic ou por gateway, já que a checagem de segurança embutida do modo automático está sendo encerrada.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
+    id: 'claude-tag-read-only-github-access-2026-12-07',
+    title: 'Claude Tag ganha acesso somente leitura ao GitHub',
+    date: '2026-12-07',
+    category: 'Administração',
+    summary:
+      'Admins dos planos Team e Enterprise podem permitir que pessoas no Slack façam perguntas sobre um repositório do GitHub sem que o Claude consiga alterá-lo. A opção “Somente leitura” fica em Configurações da organização > Claude Tag > Acesso do Claude. Sem outra permissão, o Claude não envia alterações nem abre pull requests.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/claude-tag-read-only-github-access',
+  },
+  {
     id: 'claude-inference-hooks-file-checks-2026-12-04',
     title: 'Inference hooks passam a checar arquivos enviados ao claude.ai (beta)',
     date: '2026-12-04',
