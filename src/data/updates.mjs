@@ -7,6 +7,56 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-code-changelog-2026-12-11-2-1-346',
+    title: 'Claude Code 2.1.346: sandbox pode criar repositórios no macOS e novos dados no OpenTelemetry',
+    date: '2026-12-11',
+    category: 'Claude Code',
+    summary:
+      'A versão 2.1.346 adiciona sandbox.allowNewRepositories para macOS, que permite a comandos em sandbox clonar ou criar repositórios git dentro do projeto. Também acrescenta error.type e configurações de requisição aos spans do OpenTelemetry, e avisa quando a desinstalação de um plugin pode não ter apagado opções ou segredos salvos.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog',
+  },
+  {
+    id: 'claude-dispatch-retired-2026-12-11',
+    title: 'Dispatch no Claude Cowork é aposentado',
+    date: '2026-12-11',
+    category: 'Recursos',
+    summary:
+      'O Dispatch no Claude Cowork foi aposentado. Os dados do Dispatch ainda podem ser salvos pelo app Claude Desktop por tempo limitado.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/dispatch-is-now-retired',
+  },
+  {
+    id: 'claude-status-page-uptime-2026-12-11',
+    title: 'Uptime da página de status passa a ser medido por requisições bem-sucedidas',
+    date: '2026-12-11',
+    category: 'Administração',
+    summary:
+      'O uptime da página de status do Claude passa a ser calculado pela proporção de requisições bem-sucedidas. Ele é mostrado separadamente para cada classe de modelo da API, para o claude.ai e para o Claude Code.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/status-page-uptime-from-requests',
+  },
+  {
+    id: 'claude-artifact-invites-existing-account-2026-12-10',
+    title: 'Convites de artifacts podem ser aceitos com a conta Claude que você já tem',
+    date: '2026-12-10',
+    category: 'Recursos',
+    summary:
+      'Agora é possível aceitar um convite de artifact com a conta Claude que você já usa, mesmo que o convite tenha sido enviado para um e-mail que você não usa com o Claude.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/accept-artifact-invites-existing-account',
+  },
+  {
+    id: 'claude-admin-api-project-tags-beta-2026-12-10',
+    title: 'API de administração para tags de projeto chega em beta',
+    date: '2026-12-10',
+    category: 'Administração',
+    summary:
+      'Organizações Claude Enterprise podem definir tags de projeto a partir dos próprios sistemas, em beta. Assim, os relatórios de uso e de custo agrupam os códigos que a empresa já acompanha.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/project-tags-admin-api-beta',
+  },
+  {
     id: 'claude-code-changelog-2026-12-10-2-1-345',
     title: 'Claude Code 2.1.345: retomada de workflows e troca de modelo para criptoanálise',
     date: '2026-12-10',
