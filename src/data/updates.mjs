@@ -7,6 +7,26 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-code-vscode-terminal-context-2026-12-13',
+    title: 'VS Code: Claude Code pode consultar o terminal e as abas abertas',
+    date: '2026-12-13',
+    category: 'Claude Code',
+    summary:
+      'No VS Code, dá para perguntar ao Claude sobre comandos recentes do terminal integrado, com a saída, e sobre os arquivos abertos em abas, sem copiar o erro para o prompt. Nos modos Manual e Accept edits o Claude pede permissão antes de cada consulta, e regras de permissão permitem desativar o acesso. Não está disponível em algumas configurações, como provedores de terceiros ou com telemetria desligada.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/vs-code-reads-terminal-and-tabs',
+  },
+  {
+    id: 'claude-also-shipped-2026-12-12',
+    title: 'Novidades da semana de 7 a 11 de dezembro: Claude Desktop e controles para admins',
+    date: '2026-12-12',
+    category: 'Administração',
+    summary:
+      'No app Claude Desktop, uma conversa de código apagada por engano pode ser desfeita, mesmo depois de reiniciar o app. Admins podem impedir que se acrescentem comandos fora do sandbox do Claude Code; em organizações que usam o Claude Desktop em 3P, dá para desativar “Sempre permitir” para ações em outros apps e desligar os artifacts ao vivo.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/also-shipped-december-7-2026',
+  },
+  {
     id: 'claude-code-changelog-2026-12-11-2-1-346',
     title: 'Claude Code 2.1.346: sandbox pode criar repositórios no macOS e novos dados no OpenTelemetry',
     date: '2026-12-11',
