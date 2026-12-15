@@ -11,7 +11,7 @@ export const SITE = {
   github: 'https://github.com/nckfpsdev/nck-claude-hub',
   instagram: 'https://www.instagram.com/nckdevoficial',
   // Data da última conferência de links e comandos.
-  verifiedAt: '2026-12-14',
+  verifiedAt: '2026-12-15',
 };
 
 export const NAV = [
