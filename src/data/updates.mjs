@@ -7,6 +7,156 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-academy-enrollments-admin-api-2026-12-19',
+    title: 'API de administração passa a retornar as matrículas no Claude Academy',
+    date: '2026-12-19',
+    category: 'Administração',
+    summary:
+      'Organizações Claude Enterprise elegíveis podem ler, pela API de administração, as matrículas dos membros no Claude Academy, com status e datas de conclusão dos cursos que contam para a organização.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/academy-enrollments-in-the-admin-api',
+  },
+  {
+    id: 'anthropic-expanding-safeguards-ai-research-2026-12-18',
+    title: 'Anthropic amplia as salvaguardas sobre pesquisa em IA',
+    date: '2026-12-18',
+    category: 'Administração',
+    summary:
+      'Sam McCandlish, responsável pela Política de Escalonamento Responsável da Anthropic, explica por que a empresa vai bloquear a pesquisa de pré-treinamento no próximo modelo Opus e desacelerar a velocidade com que o Claude melhora em P&D de LLMs.',
+    source: 'Anthropic',
+    url: 'https://www.anthropic.com/news/expanding-safeguards-ai-research',
+  },
+  {
+    id: 'claude-personal-finance-privacy-mode-2026-12-18',
+    title: 'Modo de privacidade do Personal Finance já está disponível',
+    date: '2026-12-18',
+    category: 'Recursos',
+    summary:
+      'Em beta, o Personal Finance pode ser aberto sem mostrar os saldos a quem estiver por perto.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/personal-finance-privacy-mode',
+  },
+  {
+    id: 'claude-saved-logins-browser-tasks-beta-2026-12-18',
+    title: 'Logins salvos para as tarefas de navegador do Claude (beta)',
+    date: '2026-12-18',
+    category: 'Recursos',
+    summary:
+      'Você salva um login uma vez, e nas próximas visitas o navegador na nuvem do Claude pode entrar no site por você.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/saved-logins-for-browser-tasks',
+  },
+  {
+    id: 'claude-code-auto-mode-changes-2027-02-16',
+    title: 'Modo automático do Claude Code muda em 16 de fevereiro de 2027',
+    date: '2026-12-18',
+    category: 'Claude Code',
+    summary:
+      'Antes de 16 de fevereiro de 2027, atualize os produtos Claude e confira qualquer gateway que você usa para continuar com o modo automático. A mudança foi marcada como descontinuação.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/auto-mode-changes-february-16',
+  },
+  {
+    id: 'claude-code-self-hosted-agent-proxy-beta-2026-12-18',
+    title: 'Agent Proxy autohospedado para o Claude Code chega em beta',
+    date: '2026-12-18',
+    category: 'Claude Code',
+    summary:
+      'Nos seus runners autohospedados, as sessões do Claude Code podem usar APIs e ferramentas internas sem receber as credenciais dos serviços.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/proxy-for-self-hosted-claude-code',
+  },
+  {
+    id: 'claude-code-changelog-2026-12-18-2-1-353',
+    title: 'Claude Code 2.1.353: aviso de retirada do Opus 4.1 e miniaturas de imagem',
+    date: '2026-12-18',
+    category: 'Claude Code',
+    summary:
+      'A versão 2.1.353 adiciona a saída earlier_results ao claude -p --output-format json e o atalho ctrl+x d para negar um site ou comando bloqueado. Também mostra avisos de retirada do Claude Opus 4.1 e miniaturas de imagens no modo tela cheia.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog#2-1-353',
+  },
+  {
+    id: 'claude-code-changelog-2026-12-17-2-1-352',
+    title: 'Claude Code 2.1.352: /code-review --stack e permissões por parâmetro de MCP',
+    date: '2026-12-17',
+    category: 'Claude Code',
+    summary:
+      'A versão 2.1.352 adiciona /code-review --stack, que revisa um branch e os que ele empilha numa única execução. Também permite regras de permissão em um parâmetro de ferramenta MCP, o ajuste pluginRedirects para administradores e fast mode no Claude Models on Google Cloud para Opus 5.5 e o Fable mais novo.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog#2-1-352',
+  },
+  {
+    id: 'claude-skills-from-mcp-servers-ga-2026-12-17',
+    title: 'Skills vindas de servidores MCP chegam ao acesso geral',
+    date: '2026-12-17',
+    category: 'Skills',
+    summary:
+      'As skills que servidores MCP entregam junto com as ferramentas estão disponíveis para todos e ligadas por padrão nos planos Pro, Max e Ultra.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/skills-from-mcp-servers-are-generally-available',
+  },
+  {
+    id: 'claude-sheets-ga-2026-12-17',
+    title: 'Claude Sheets chega ao acesso geral',
+    date: '2026-12-17',
+    category: 'Recursos',
+    summary:
+      'Peça um controle de tarefas, um orçamento ou um modelo financeiro, e o Claude monta uma planilha funcional que você, sua equipe e o Claude podem editar juntos.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/claude-sheets-is-generally-available',
+  },
+  {
+    id: 'claude-smart-reports-mcp-beta-2026-12-17',
+    title: 'Smart Reports MCP chega em beta',
+    date: '2026-12-17',
+    category: 'Administração',
+    summary:
+      'Admins de organizações Claude Enterprise podem perguntar ao Claude, em um chat, como a organização usa o Claude.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/smart-reports-mcp',
+  },
+  {
+    id: 'claude-code-changelog-2026-12-16-2-1-349',
+    title: 'Claude Code 2.1.349: assinatura de eventos de servidores MCP e plugin Claude Platform',
+    date: '2026-12-16',
+    category: 'Claude Code',
+    summary:
+      'A versão 2.1.349 permite assinar eventos de servidores MCP, em beta opcional nos planos Pro, Max e Ultra. Também traz o plugin Claude Platform, que consulta a documentação da API enquanto você cria, e a variável CLAUDE_CODE_WEB_SEARCH_MODEL para escolher o modelo das buscas na web.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog#2-1-349',
+  },
+  {
+    id: 'claude-code-changelog-2026-12-14-2-1-347',
+    title: 'Claude Code 2.1.347: /desktop e entrada de conta corporativa por gestão de dispositivos',
+    date: '2026-12-14',
+    category: 'Claude Code',
+    summary:
+      'A versão 2.1.347 adiciona /desktop e claude --desktop para quem entra com chave de API ou conta do Console, e /eval-builder em beta nos planos pagos. Também permite login corporativo pela gestão de dispositivos, configurando inferenceIdpOidc e ANTHROPIC_BASE_URL nas configurações gerenciadas.',
+    source: 'Changelog do Claude Code',
+    url: 'https://code.claude.com/docs/en/changelog#2-1-347',
+  },
+  {
+    id: 'anthropic-conjectures-2026-12-17',
+    title: 'Anthropic lança Claude Conjectures, com catálogo aberto e até US$ 100 milhões em bolsas',
+    date: '2026-12-17',
+    category: 'Recursos',
+    summary:
+      'Cientistas da Anthropic usaram o Claude para buscar padrões em dados científicos públicos e obtiveram dezenas de milhares de possíveis descobertas em biologia. As ideas mais promissoras estão num catálogo aberto, com até US$ 100 milhões em bolsas para pesquisadores seguirem essas linhas.',
+    source: 'Anthropic',
+    url: 'https://www.anthropic.com/conjectures',
+  },
+  {
+    id: 'anthropic-recruitment-operation-russia-2026-12-15',
+    title: 'Anthropic relata uso do Claude em operação de recrutamento enganoso para a guerra na Ucrânia',
+    date: '2026-12-15',
+    category: 'Administração',
+    summary:
+      'O relatório detalha como o Claude foi usado em uma operação para recrutar estrangeiros de forma enganosa para a guerra da Rússia contra a Ucrânia, e como a Anthropic respondeu.',
+    source: 'Anthropic',
+    url: 'https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia',
+  },
+  {
     id: 'claude-code-vscode-terminal-context-2026-12-13',
     title: 'VS Code: Claude Code pode consultar o terminal e as abas abertas',
     date: '2026-12-13',
