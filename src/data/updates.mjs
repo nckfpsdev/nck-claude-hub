@@ -7,6 +7,126 @@ const RELEASE_NOTES = 'https://support.claude.com/en/articles/12138966-release-n
 
 export const UPDATES = [
   {
+    id: 'claude-projects-message-each-other-beta-2026-12-22',
+    title: 'Projetos do Claude podem enviar mensagens entre si (beta)',
+    date: '2026-12-22',
+    category: 'Recursos',
+    summary:
+      'Em beta, nos planos Pro, Max e Ultra, um projeto pode enviar uma pergunta aos seus outros projetos e receber a resposta de volta.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/projects-can-message-each-other',
+  },
+  {
+    id: 'claude-duet-choose-model-effort-2026-12-21',
+    title: 'Claude Duet: escolha de modelo e nível de esforço',
+    date: '2026-12-21',
+    category: 'Recursos',
+    summary:
+      'Nos planos Pro, Max e Ultra, e nos planos Team quando a organização permitir, você escolhe o modelo e o nível de esforço do Claude Duet.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/choose-claude-duet-model-on-more-plans',
+  },
+  {
+    id: 'claude-3d-builds-beta-2026-12-21',
+    title: 'Claude 3D Builds entra em beta',
+    date: '2026-12-21',
+    category: 'Recursos',
+    summary:
+      'Você descreve um objeto e o Claude desenha um modelo 3D que pode ser refinado e testado. O recurso está em beta para contas Individual.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/design-3d-parts-in-claude',
+  },
+  {
+    id: 'claude-opus-sonnet-5-6-generally-available-2026-12-21',
+    title: 'Claude Opus 5.6 e Claude Sonnet 5.6 ficam disponíveis',
+    date: '2026-12-21',
+    category: 'Modelos',
+    summary:
+      'Modelos mais inteligentes para programação e trabalho profissional, agora disponíveis em geral (GA) na plataforma Claude e na API.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6',
+  },
+  {
+    id: 'claude-opus-sonnet-5-6-time-estimates-2026-12-21',
+    title: 'Estimativas de tempo mais realistas no Opus 5.6 e no Sonnet 5.6',
+    date: '2026-12-21',
+    category: 'Modelos',
+    summary:
+      'Claude Opus 5.6 e Claude Sonnet 5.6 passam a estimar com mais realismo quanto tempo o próprio trabalho vai levar.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/better-time-estimates',
+  },
+  {
+    id: 'claude-opus-5-6-data-retention-2026-12-21',
+    title: 'Retenção de dados do Claude Opus 5.6 para empresas',
+    date: '2026-12-21',
+    category: 'Administração',
+    summary:
+      'Explica como funciona a retenção de dados do Opus 5.6 para empresas. Os planos de consumo não mudam.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/claude-opus-5-6-data-retention',
+  },
+  {
+    id: 'claude-sonnet-5-6-thinking-always-on-2026-12-21',
+    title: 'Pensamento sempre ativo no Claude Sonnet 5.6',
+    date: '2026-12-21',
+    category: 'Modelos',
+    summary:
+      'O Sonnet 5.6 sempre usa pensamento antes de responder. Quem envia pedidos que pulam o pensamento inicial deve ajustá-los antes de trocar de modelo.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on',
+  },
+  {
+    id: 'claude-structured-outputs-change-2026-12-21',
+    title: 'Mudança nas saídas estruturadas do Opus 5.6 e do Sonnet 5.6',
+    date: '2026-12-21',
+    category: 'Modelos',
+    summary:
+      'Nesses modelos, as saídas estruturadas deixam de garantir que a resposta siga o esquema. Atualize o app antes de trocar de modelo.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/structured-outputs-v2',
+  },
+  {
+    id: 'claude-thinking-summaries-no-stream-2026-12-21',
+    title: 'Resumos do pensamento deixam de ser transmitidos em streaming no Opus 5.6 e no Sonnet 5.6',
+    date: '2026-12-21',
+    category: 'Modelos',
+    summary:
+      'Cada resumo do pensamento do Claude passa a chegar de uma vez, e não aos poucos.',
+    source: 'Changelog do Claude (claude.com)',
+    url: 'https://claude.com/changelog/thinking-summaries-no-longer-stream',
+  },
+  {
+    id: 'anthropic-piloting-speed-limit-ai-self-improvement-2026-12-21',
+    title: 'Anthropic testa um limite de velocidade para a autoevolução da IA',
+    date: '2026-12-21',
+    category: 'Administração',
+    summary:
+      'A empresa relata o que aprendeu ao segurar um novo modelo de fronteira fora da pesquisa de capacidades por 14 dias.',
+    source: 'Anthropic',
+    url: 'https://www.anthropic.com/news/piloting-a-speed-limit',
+  },
+  {
+    id: 'anthropic-updating-claudes-constitution-2026-12-21',
+    title: 'Anthropic atualiza a constituição do Claude',
+    date: '2026-12-21',
+    category: 'Administração',
+    summary:
+      'A constituição descreve o caráter e o comportamento que a Anthropic busca no treinamento do Claude. A versão atualizada foi publicada nessa data.',
+    source: 'Anthropic',
+    url: 'https://www.anthropic.com/news/updating-claudes-constitution',
+  },
+  {
+    id: 'anthropic-aligning-claude-technical-reports-2026-12-21',
+    title: 'Anthropic compartilha sua abordagem atual de alinhamento do Claude',
+    date: '2026-12-21',
+    category: 'Administração',
+    summary:
+      'A empresa publicou dois relatórios técnicos: um sobre os métodos de treinamento de alinhamento e outro sobre as avaliações de alinhamento.',
+    source: 'Anthropic',
+    url: 'https://www.anthropic.com/research/aligning-claude',
+  },
+  {
     id: 'claude-academy-enrollments-admin-api-2026-12-19',
     title: 'API de administração passa a retornar as matrículas no Claude Academy',
     date: '2026-12-19',
